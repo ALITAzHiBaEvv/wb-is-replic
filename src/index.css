@@ -1,0 +1,7 @@
+@tailwindcss base;
+@tailwindcss components;
+@tailwindcss utilities;
+
+.wb-gradient {
+  background: linear-gradient(90deg, #cb11ab 0%, #481173 100%);
+}
